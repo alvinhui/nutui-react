@@ -1,0 +1,20 @@
+packages/nutui-react-cli/CHANGELOG.md
+  h_1a420ef55bf221 5-11
+packages/nutui-react-cli/package.json
+  h_1a420ef55bf221 3
+packages/nutui-react-taro-cli/CHANGELOG.md
+  h_1a420ef55bf221 5-11
+packages/nutui-react-taro-cli/package.json
+  h_1a420ef55bf221 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "39b6082afff653f0a83404b3eebdb4fff300cf00",
+  "prompts": {},
+  "humans": {
+    "h_1a420ef55bf221": {
+      "author": "xuwentao.59 <xuwentao.59@jd.com>"
+    }
+  }
+}
