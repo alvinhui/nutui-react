@@ -1,0 +1,20 @@
+packages/nutui-react-cli-core/src/__tests__/sdk-loader.test.ts
+  h_1a420ef55bf221 160-172
+packages/nutui-react-cli-core/src/telemetry/sdk-loader.ts
+  h_1a420ef55bf221 198-204
+packages/nutui-react-cli/CHANGELOG.md
+  h_1a420ef55bf221 13
+packages/nutui-react-taro-cli/CHANGELOG.md
+  h_1a420ef55bf221 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0eac996d19dc4601d43022dc7818a72710739d5a",
+  "prompts": {},
+  "humans": {
+    "h_1a420ef55bf221": {
+      "author": "xuwentao.59 <xuwentao.59@jd.com>"
+    }
+  }
+}
