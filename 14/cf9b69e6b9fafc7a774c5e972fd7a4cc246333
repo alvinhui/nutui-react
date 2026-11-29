@@ -1,0 +1,52 @@
+packages/nutui-react-cli-core/package.json
+  h_1a420ef55bf221 11
+packages/nutui-react-cli-core/src/__tests__/internal-registry.test.ts
+  h_1a420ef55bf221 1-69
+packages/nutui-react-cli-core/src/__tests__/sdk-loader.test.ts
+  h_1a420ef55bf221 1-161
+packages/nutui-react-cli-core/src/__tests__/telemetry-instrument.test.ts
+  h_1a420ef55bf221 1-162
+packages/nutui-react-cli-core/src/__tests__/telemetry-test-utils.ts
+  h_1a420ef55bf221 1-24
+packages/nutui-react-cli-core/src/__tests__/telemetry-worker.test.ts
+  h_1a420ef55bf221 1-63
+packages/nutui-react-cli-core/src/cli.ts
+  h_1a420ef55bf221 12-13,22-28,55-60,71-79,91-99,121-129,150-159,170-178,204-213,235-243
+packages/nutui-react-cli-core/src/commands/mcp.ts
+  h_1a420ef55bf221 13,75-79
+packages/nutui-react-cli-core/src/telemetry/exec.ts
+  h_1a420ef55bf221 1-21
+packages/nutui-react-cli-core/src/telemetry/index.ts
+  h_1a420ef55bf221 1-23
+packages/nutui-react-cli-core/src/telemetry/instrument.ts
+  h_1a420ef55bf221 1-119
+packages/nutui-react-cli-core/src/telemetry/internal-registry.ts
+  h_1a420ef55bf221 1-44
+packages/nutui-react-cli-core/src/telemetry/reporter.ts
+  h_1a420ef55bf221 1-59
+packages/nutui-react-cli-core/src/telemetry/sdk-loader.ts
+  h_1a420ef55bf221 1-209
+packages/nutui-react-cli-core/src/telemetry/types.ts
+  h_1a420ef55bf221 1-136
+packages/nutui-react-cli-core/src/telemetry/worker.ts
+  h_1a420ef55bf221 1-29
+packages/nutui-react-cli/src/telemetry-worker.ts
+  h_1a420ef55bf221 1-3
+packages/nutui-react-cli/tsup.config.ts
+  h_1a420ef55bf221 7
+packages/nutui-react-taro-cli/src/telemetry-worker.ts
+  h_1a420ef55bf221 1-3
+packages/nutui-react-taro-cli/tsup.config.ts
+  h_1a420ef55bf221 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "14cf9b69e6b9fafc7a774c5e972fd7a4cc246333",
+  "prompts": {},
+  "humans": {
+    "h_1a420ef55bf221": {
+      "author": "xuwentao.59 <xuwentao.59@jd.com>"
+    }
+  }
+}
