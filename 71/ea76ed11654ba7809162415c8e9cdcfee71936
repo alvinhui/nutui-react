@@ -1,0 +1,44 @@
+packages/nutui-react-cli-core/src/__tests__/exec.test.ts
+  h_1a420ef55bf221 29
+packages/nutui-react-cli-core/src/__tests__/sdk-loader.test.ts
+  h_1a420ef55bf221 133-144,153-157
+packages/nutui-react-cli-core/src/__tests__/skills.test.ts
+  h_1a420ef55bf221 12-18,41-43,45-46,48,50-51,54-69
+packages/nutui-react-cli-core/src/telemetry/sdk-loader.ts
+  h_1a420ef55bf221 198
+packages/nutui-react-cli/CHANGELOG.md
+  h_1a420ef55bf221 13
+packages/nutui-react-cli/skills/nutui-react-to-taro/SKILL.en.md
+  h_1a420ef55bf221 235-236
+packages/nutui-react-cli/skills/nutui-react-to-taro/SKILL.md
+  h_1a420ef55bf221 191-192
+packages/nutui-react-cli/skills/nutui-react-v3-to-v4/SKILL.en.md
+  h_1a420ef55bf221 111-112
+packages/nutui-react-cli/skills/nutui-react-v3-to-v4/SKILL.md
+  h_1a420ef55bf221 111-112
+packages/nutui-react-cli/skills/nutui-react/SKILL.en.md
+  h_1a420ef55bf221 133-134
+packages/nutui-react-cli/skills/nutui-react/SKILL.md
+  h_1a420ef55bf221 129-130
+packages/nutui-react-taro-cli/CHANGELOG.md
+  h_1a420ef55bf221 13
+packages/nutui-react-taro-cli/skills/nutui-react-taro-v3-to-v4/SKILL.en.md
+  h_1a420ef55bf221 111-112
+packages/nutui-react-taro-cli/skills/nutui-react-taro-v3-to-v4/SKILL.md
+  h_1a420ef55bf221 111-112
+packages/nutui-react-taro-cli/skills/nutui-react-taro/SKILL.en.md
+  h_1a420ef55bf221 133-134
+packages/nutui-react-taro-cli/skills/nutui-react-taro/SKILL.md
+  h_1a420ef55bf221 127-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "71ea76ed11654ba7809162415c8e9cdcfee71936",
+  "prompts": {},
+  "humans": {
+    "h_1a420ef55bf221": {
+      "author": "xuwentao.59 <xuwentao.59@jd.com>"
+    }
+  }
+}
