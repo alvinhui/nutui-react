@@ -1,0 +1,36 @@
+packages/nutui-react-cli-core/src/__tests__/telemetry-privacy.test.ts
+  h_1a420ef55bf221 1-60
+packages/nutui-react-cli-core/src/__tests__/telemetry-worker.test.ts
+  h_1a420ef55bf221 4,18-37,83-97
+packages/nutui-react-cli-core/src/telemetry/index.ts
+  h_1a420ef55bf221 3,10
+packages/nutui-react-cli-core/src/telemetry/privacy.ts
+  h_1a420ef55bf221 1-13
+packages/nutui-react-cli-core/src/telemetry/worker.ts
+  h_1a420ef55bf221 2,21
+packages/nutui-react-cli/CHANGELOG.md
+  h_1a420ef55bf221 14
+packages/nutui-react-cli/README.md
+  h_1a420ef55bf221 11-22
+packages/nutui-react-taro-cli/CHANGELOG.md
+  h_1a420ef55bf221 14
+packages/nutui-react-taro-cli/README.md
+  h_1a420ef55bf221 14-25
+src/sites/sites-react/doc/docs/ai-react/cli.en-US.md
+  h_1a420ef55bf221 17-28
+src/sites/sites-react/doc/docs/ai-react/cli.md
+  h_1a420ef55bf221 17-28
+src/sites/sites-react/doc/docs/ai-taro/cli.md
+  h_1a420ef55bf221 19-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "11e1f3cc80acbaadd7b92baaddca44acf28e6948",
+  "prompts": {},
+  "humans": {
+    "h_1a420ef55bf221": {
+      "author": "xuwentao.59 <xuwentao.59@jd.com>"
+    }
+  }
+}
