@@ -1,0 +1,20 @@
+packages/nutui-react-cli-core/src/__tests__/reporter.test.ts
+  h_1a420ef55bf221 1-41
+packages/nutui-react-cli-core/src/__tests__/telemetry-privacy.test.ts
+  h_1a420ef55bf221 8
+packages/nutui-react-cli-core/src/__tests__/telemetry-worker.test.ts
+  h_1a420ef55bf221 1,5,21-22,30-36,51-52,54,60-62
+packages/nutui-react-cli-core/src/__tests__/usage-dispatcher.test.ts
+  h_1a420ef55bf221 13,52-60,76-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5545727880963411e23d0c6c628d847faa229b5e",
+  "prompts": {},
+  "humans": {
+    "h_1a420ef55bf221": {
+      "author": "xuwentao.59 <xuwentao.59@jd.com>"
+    }
+  }
+}
