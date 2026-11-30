@@ -1,0 +1,36 @@
+packages/nutui-react-cli/CHANGELOG.md
+  h_1a420ef55bf221 19
+packages/nutui-react-cli/skills/nutui-react-to-taro/SKILL.en.md
+  h_1a420ef55bf221 235
+packages/nutui-react-cli/skills/nutui-react-to-taro/SKILL.md
+  h_1a420ef55bf221 191
+packages/nutui-react-cli/skills/nutui-react-v3-to-v4/SKILL.en.md
+  h_1a420ef55bf221 111
+packages/nutui-react-cli/skills/nutui-react-v3-to-v4/SKILL.md
+  h_1a420ef55bf221 111
+packages/nutui-react-cli/skills/nutui-react/SKILL.en.md
+  h_1a420ef55bf221 133
+packages/nutui-react-cli/skills/nutui-react/SKILL.md
+  h_1a420ef55bf221 129
+packages/nutui-react-taro-cli/CHANGELOG.md
+  h_1a420ef55bf221 19
+packages/nutui-react-taro-cli/skills/nutui-react-taro-v3-to-v4/SKILL.en.md
+  h_1a420ef55bf221 111
+packages/nutui-react-taro-cli/skills/nutui-react-taro-v3-to-v4/SKILL.md
+  h_1a420ef55bf221 111
+packages/nutui-react-taro-cli/skills/nutui-react-taro/SKILL.en.md
+  h_1a420ef55bf221 133
+packages/nutui-react-taro-cli/skills/nutui-react-taro/SKILL.md
+  h_1a420ef55bf221 127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e8327b67d96279aedcec38dc2fc14b07bc2ca77e",
+  "prompts": {},
+  "humans": {
+    "h_1a420ef55bf221": {
+      "author": "xuwentao.59 <xuwentao.59@jd.com>"
+    }
+  }
+}
