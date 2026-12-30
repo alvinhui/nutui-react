@@ -1,0 +1,30 @@
+src/sites/sites-react/doc/docs/react/migrate-from-v3.md
+  s_1b2a1cb406bac5::t_d3a9fdd5080a73 229-231,233,236-241,243-349
+  s_1b2a1cb406bac5::t_d820097dccc498 242
+  s_1b2a1cb406bac5::t_6de70f8d189e29 232,234-235
+src/sites/sites-react/doc/docs/react/migrate-from-v3.en-US.md
+  s_1b2a1cb406bac5::t_d820097dccc498 242
+  s_1b2a1cb406bac5::t_6de70f8d189e29 232,234-235
+  s_1b2a1cb406bac5::t_d3a9fdd5080a73 229-231,233,236-241,243-349
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "a04f26f54521ca5086ccec20ab523b9b9e210d90",
+  "prompts": {},
+  "humans": {
+    "h_f63524361782a3": {
+      "author": "alvinhui <alvin.hui@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_1b2a1cb406bac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c5d9-53a3-7e20-835c-0dbfc3df07b7",
+        "model": "DeepSeek-V4.1-Flash-Local-joybuilder"
+      },
+      "human_author": "alvinhui <alvin.hui@qq.com>"
+    }
+  }
+}
