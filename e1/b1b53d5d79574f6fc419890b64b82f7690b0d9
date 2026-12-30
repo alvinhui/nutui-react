@@ -1,0 +1,26 @@
+src/packages/lottie/lottiemp.taro.dynamic.tsx
+  s_c34d0e126ea3b5::t_a469ef94bde47c 1-4
+src/packages/lottie/lottieweb.taro.dynamic.tsx
+  s_c34d0e126ea3b5::t_a469ef94bde47c 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e1b1b53d5d79574f6fc419890b64b82f7690b0d9",
+  "prompts": {},
+  "humans": {
+    "h_f63524361782a3": {
+      "author": "alvinhui <alvin.hui@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_c34d0e126ea3b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c633-d2e3-7842-8a12-937a6bfd2173",
+        "model": "DeepSeek-V4.1-Flash-1214-Local-joybuilder"
+      },
+      "human_author": "alvinhui <alvin.hui@qq.com>"
+    }
+  }
+}
