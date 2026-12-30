@@ -1,0 +1,32 @@
+packages/nutui-taro-demo/config/index.js
+  s_c34d0e126ea3b5::t_a469ef94bde47c 49
+.pnpmfile.cjs
+  s_c34d0e126ea3b5::t_5a9ece16d10409 16-17
+packages/nutui-taro-demo/package.json
+  s_c34d0e126ea3b5::t_a469ef94bde47c 43
+  s_c34d0e126ea3b5::t_6f11fbc4768c0d 106-107
+packages/nutui-taro-demo/.gitignore
+  s_c34d0e126ea3b5::t_8a8a2f01fc736b 22
+  s_c34d0e126ea3b5::t_b9aefcc19f3ced 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "bcf7f8bdf92d957dc35c199143e2b7907a33dec0",
+  "prompts": {},
+  "humans": {
+    "h_f63524361782a3": {
+      "author": "alvinhui <alvin.hui@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_c34d0e126ea3b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c633-d2e3-7842-8a12-937a6bfd2173",
+        "model": "DeepSeek-V4.1-Flash-1214-Local-joybuilder"
+      },
+      "human_author": "alvinhui <alvin.hui@qq.com>"
+    }
+  }
+}
