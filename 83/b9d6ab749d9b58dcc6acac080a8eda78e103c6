@@ -1,0 +1,34 @@
+src/packages/animate/animate.scss
+  s_b4a7fba4fdd345::t_3e151ba1e7872a 263-268
+  s_b4a7fba4fdd345::t_ee2aad34a92f8a 261-262,269-272,277
+  s_b4a7fba4fdd345::t_29674894daebbb 273-276
+src/packages/animate/demo.scss
+  s_b4a7fba4fdd345::t_ee2aad34a92f8a 1-6,8-17,19-23
+  s_b4a7fba4fdd345::t_b0acb25d610215 7
+  s_b4a7fba4fdd345::t_3e151ba1e7872a 18
+src/packages/animate/animate.taro.tsx
+  s_b4a7fba4fdd345::t_ee2aad34a92f8a 20,47
+src/packages/animate/demo.taro.tsx
+  s_b4a7fba4fdd345::t_ee2aad34a92f8a 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "83b9d6ab749d9b58dcc6acac080a8eda78e103c6",
+  "prompts": {},
+  "humans": {
+    "h_f63524361782a3": {
+      "author": "alvinhui <alvin.hui@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_b4a7fba4fdd345": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2caca-6f80-7192-9fd8-087e4f9462b2",
+        "model": "DeepSeek-V4.1-Flash-1214-Local-joybuilder"
+      },
+      "human_author": "alvinhui <alvin.hui@qq.com>"
+    }
+  }
+}
