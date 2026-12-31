@@ -17,7 +17,7 @@ const classPrefix = 'nut-animate'
 export const Animate: FunctionComponent<Partial<TaroAnimateProps>> = (
   props
 ) => {
-  const { className, type, action, loop, onClick, children, style } = {
+  const { className, type, action, loop, onClick, children, ...rest } = {
     ...defaultProps,
     ...props,
   }
@@ -44,7 +44,7 @@ export const Animate: FunctionComponent<Partial<TaroAnimateProps>> = (
 
   return (
     <View className="nut-animate">
-      <View className={classes} onClick={handleClick} style={style}>
+      <View className={classes} onClick={handleClick} {...rest}>
         {children}
       </View>
     </View>

@@ -258,4 +258,21 @@
   .loop {
     animation-iteration-count: infinite;
   }
+
+  /* #ifdef dynamic */
+  .nut-ani-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nut-button {
+    width: auto;
+    align-self: flex-start;
+  }
+
+  .nut-button-wrap {
+    width: auto;
+  }
+  /* #endif */
 }
