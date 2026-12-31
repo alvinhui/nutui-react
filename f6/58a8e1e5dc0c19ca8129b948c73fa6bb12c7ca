@@ -1,0 +1,26 @@
+src/sites/components/header.tsx
+  s_991e231922ae13::t_e9da23245260c8 134-135,137-139,143,146-147
+src/sites/components/header.scss
+  s_991e231922ae13::t_e9da23245260c8 2,4-9,11-28,32-34,38-39,42-47,49-59,64,68-69,71-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "f658a8e1e5dc0c19ca8129b948c73fa6bb12c7ca",
+  "prompts": {},
+  "humans": {
+    "h_f63524361782a3": {
+      "author": "alvinhui <alvin.hui@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_991e231922ae13": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c6c3-e931-7db0-a2e5-3ba6b6de89b6",
+        "model": "DeepSeek-V4.1-Flash-1214-Local-joybuilder"
+      },
+      "human_author": "alvinhui <alvin.hui@qq.com>"
+    }
+  }
+}
